@@ -14,34 +14,14 @@ express-validator (for backend input validation)
 
 nodemon (for auto-reloading backend during development)
 
-2. Project Structure
-   patient-management-system/
-   ├─ backend/
-   │ ├─ package.json
-   │ ├─ app.js
-   │ ├─ db.js
-   │ ├─ .env
-   │ ├─ routes/
-   │ │ └─ patients.js
-   │ └─ controllers/
-   │ └─ patientController.js
-   └─ frontend/
-   ├─ package.json
-   ├─ .env
-   ├─ src/
-   │ ├─ App.js
-   │ ├─ api.js
-   │ └─ components/
-   │ ├─ PatientForm.js
-   │ └─ PatientList.js
-   └─ public/
 
-3. Steps to Run the Project
-   Backend
+2. Steps to Run the Project
 
-Navigate to the backend folder: cd backend
+Backend
 
-Install dependencies:npm install
+Navigate to the backend folder : cd backend
+
+Install dependencies : npm install
 
 Create a .env file in backend/ with the following content:
 
@@ -60,20 +40,20 @@ The backend will run at: http://localhost:4000
 
 Frontend
 
-Navigate to the frontend folder: cd frontend
+Navigate to the frontend folder : cd frontend
 
-Install dependencies: npm install
+Install dependencies : npm install
 
 Create a .env file in frontend/ (optional) to define API URL:
 REACT_APP_API_URL=http://localhost:4000/api
 
-Run the frontend React app: npm start
+Run the frontend React app : npm start
 
 The frontend will open at:
 
 http://localhost:3000
 
-4. Database Setup
+3. Database Setup
 
 Open phpMyAdmin (or MySQL CLI).
 
@@ -94,7 +74,7 @@ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
 updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 );
 
-5. Features
+4. Features
 
 Add new patients (Create)
 
