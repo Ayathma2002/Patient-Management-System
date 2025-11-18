@@ -1,0 +1,15 @@
+CREATE DATABASE IF NOT EXISTS patient_db;
+
+USE patient_db;
+
+CREATE TABLE IF NOT EXISTS patients (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(150) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    telephone VARCHAR(15) NOT NULL,
+    gender ENUM('Male', 'Female', 'Other') DEFAULT 'Other',
+    address TEXT,
+    nic_passport VARCHAR(50),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
